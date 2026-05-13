@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katana Trade LTD EOOD | Global Wholesale & Distribution Excellence</title>
+    <style>
+        /* DESIGN SYSTEM: CORPORATE TRADE & LOGISTICS */
+        :root {
+            --primary: #1a237e;     /* Deep Indigo */
+            --accent: #c62828;      /* Katana Red */
+            --bg-neutral: #f5f7f9;  /* Soft Business Grey */
+            --text-main: #263238;
+            --text-light: #ffffff;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-neutral);
+        }
+
+        /* 1. HERO SECTION 
+           Professional gradient with geometric accents
+        */
+        header {
+            height: 90vh;
+            background: linear-gradient(135deg, rgba(26, 35, 126, 0.9), rgba(13, 71, 161, 0.8)),
+                        repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,0.05) 20px, rgba(255,255,255,0.05) 40px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: clamp(1rem, 2vw, 1.4rem);
+            max-width: 750px;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .hero-cta {
+            margin-top: 40px;
+            padding: 15px 40px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 4px;
+        }
+
+        /* 2. ABOUT US (The Trade Hub) */
+        section { padding: 100px 10%; }
+
+        .about-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .label {
+            color: var(--accent);
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #546e7a;
+            margin-bottom: 20px;
+        }
+
+        /* 3. CORE SERVICES (Merchant Wholesalers) */
+        .services-section { background-color: var(--white); }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            padding: 45px;
+            background: var(--bg-neutral);
+            border-left: 5px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: scale(1.03);
+            background: var(--white);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* 4. VALUES */
+        .values-box {
+            background-color: var(--primary);
+            color: var(--text-light);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .val-item h4 { color: var(--accent); font-size: 1.2rem; margin-bottom: 10px; }
+
+        /* 5. SUPPLY CHAIN STEPS */
+        .flow-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 60px;
+        }
+
+        .flow-step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 30px;
+            background: var(--white);
+            border: 1px solid #e0e0e0;
+        }
+
+        .step-id {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #f0f0f0;
+            line-height: 1;
+        }
+
+        /* 6. CONTACTS */
+        .contact-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 60px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+        }
+
+        .form-row { margin-bottom: 30px; }
+        .form-row label {
+            display: block;
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .mock-field {
+            width: 100%;
+            padding: 15px;
+            background: #fafafa;
+            border: 1px solid #eeeeee;
+            color: #999;
+        }
+
+        /* 7. FOOTER */
+        footer {
+            background: #102027;
+            color: var(--text-light);
+            padding: 80px 10% 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+
+        @media (max-width: 768px) {
+            .about-wrap { grid-template-columns: 1fr; }
+            section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Katana Trade LTD</h1>
+        <p>Strategic Merchant Wholesale & Global Distribution of Non-Durable Goods</p>
+        <a href="#contact" class="hero-cta">Partner with us</a>
+    </header>
+
+    <section>
+        <div class="about-wrap">
+            <div>
+                <span class="label">Trade Hub: Bulgaria</span>
+                <h2 class="section-title">Reliable Logistics, Global Reach</h2>
+            </div>
+            <div class="about-text">
+                <p>KATANA TRADE LTD EOOD is a premier Bulgarian enterprise specializing in the merchant wholesale of non-durable goods. Headquartered in the strategic port city of Burgas, we serve as a critical nexus for international trade, connecting European manufacturers with global markets. Our firm is dedicated to operational precision, leveraging the unique logistical advantages of the Black Sea region to provide seamless supply chain solutions. At Katana Trade, we believe that efficiency is the sharpest tool in business, ensuring that every transaction is executed with the speed and reliability our corporate partners demand.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <span class="label" style="text-align: center;">Our Focus</span>
+        <h2 class="section-title" style="text-align: center;">Wholesale Trade Portfolios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Non-Durable Merchant Wholesale</h3>
+                <p>We manage extensive inventories of non-durable goods, ensuring consistent supply for retailers and secondary wholesalers. Our expertise in "Miscellaneous Nondurable Goods" allows us to adapt quickly to market shifts.</p>
+            </div>
+            <div class="service-card">
+                <h3>Regional Distribution</h3>
+                <p>Utilizing our base in Burgas, we provide optimized distribution networks throughout Bulgaria and Eastern Europe. We handle the complexities of regional trade so you can focus on growth.</p>
+            </div>
+            <div class="service-card">
+                <h3>Global Supply Management</h3>
+                <p>As part of the broader Wholesale Trade sector, we offer strategic sourcing and procurement services, maintaining high standards of quality control and documentation for all international shipments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-box">
+        <span class="label" style="color: white; opacity: 0.7;">The Katana Edge</span>
+        <h2 class="section-title" style="color: white;">Business Integrity</h2>
+        <div class="values-grid">
+            <div class="val-item">
+                <h4>Strategic Port Access</h4>
+                <p>Operating from Burgas provides us with unparalleled maritime and land-based logistical advantages.</p>
+            </div>
+            <div class="val-item">
+                <h4>Verified Operations</h4>
+                <p>A established legal entity in Bulgaria, compliant with EU trade regulations and standards.</p>
+            </div>
+            <div class="val-item">
+                <h4>Supply Continuity</h4>
+                <p>Dedicated to maintaining robust inventory levels to prevent supply chain disruptions for our partners.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="label" style="text-align: center;">Our Methodology</span>
+        <h2 class="section-title" style="text-align: center;">The Trade Lifecycle</h2>
+        <div class="flow-container">
+            <div class="flow-step">
+                <div class="step-id">01</div>
+                <h4>Sourcing</h4>
+                <p>Identification of high-demand non-durable goods from verified global manufacturers.</p>
+            </div>
+            <div class="flow-step">
+                <div class="step-id">02</div>
+                <h4>Warehousing</h4>
+                <p>Secure storage and inventory management in our regional facilities in Burgas.</p>
+            </div>
+            <div class="flow-step">
+                <div class="step-id">03</div>
+                <h4>Distribution</h4>
+                <p>Precision logistics and delivery to our network of trade partners across the continent.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: var(--bg-neutral);">
+        <div class="contact-container">
+            <h2 class="section-title" style="text-align: center;">Trade Inquiry</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Contact our procurement team to discuss wholesale opportunities.</p>
+            <div class="form-row">
+                <label>Corporate Name</label>
+                <div class="mock-field">Enter company name...</div>
+            </div>
+            <div class="form-row">
+                <label>Business Email</label>
+                <div class="mock-field">contact@corporate.network</div>
+            </div>
+            <div class="form-row">
+                <label>Inquiry Details</label>
+                <div class="mock-field" style="height: 100px;">Describe your wholesale needs...</div>
+            </div>
+            <div style="text-align: center;">
+                <div class="hero-cta" style="display: inline-block; cursor: pointer; border: none;">Submit Proposal</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 style="color: var(--accent); margin-bottom: 15px;">KATANA TRADE LTD</h3>
+                <p>Wholesale Trade Specialists</p>
+                <p>Burgas, Bulgaria</p>
+            </div>
+            <div class="footer-col">
+                <h4 style="margin-bottom: 15px;">Headquarters</h4>
+                <p>16 Vasil Levski str./blvd. AP. OFIS 121</p>
+                <p>FLOOR 1, Burgas, 8000 Bulgaria</p>
+            </div>
+            <div class="footer-col">
+                <h4 style="margin-bottom: 15px;">Communications</h4>
+                <p>Email: <strong>info@katanatrade.network</strong></p>
+                <p>Key Principal: Aleksandr Barduk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 KATANA TRADE LTD EOOD. Registered in the Republic of Bulgaria. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
